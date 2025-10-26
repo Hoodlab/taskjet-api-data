@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "Finalize Q4 marketing budget",
+    "description": "Review the proposed budget and approve the final figures for the upcoming quarter.",
+    "priority": "HIGH",
+    "reminderEnabled": true,
+    "dueDate": "2025-10-28",
+    "tags": "WORK",
+    "isCompleted": false
+  },
+  {
+    "id": 2,
+    "title": "Schedule annual doctor's appointment",
+    "description": "Call Dr. Smith's office to book a check-up for November.",
+    "priority": "MEDIUM",
+    "reminderEnabled": true,
+    "dueDate": "2025-10-29",
+    "tags": "HEALTH",
+    "isCompleted": true
+  },
+  {
+    "id": 3,
+    "title": "Buy plane tickets for holiday trip",
+    "description": "Find the best deals for flights to Hawaii for the December vacation.",
+    "priority": "HIGH",
+    "reminderEnabled": false,
+    "dueDate": "2025-11-05",
+    "tags": "PERSONAL",
+    "isCompleted": false
+  },
+  {
+    "id": 4,
+    "title": "Renew gym membership",
+    "description": "",
+    "priority": "LOW",
+    "reminderEnabled": false,
+    "dueDate": "2025-10-30",
+    "tags": "HEALTH",
+    "isCompleted": false
+  },
+  {
+    "id": 5,
+    "title": "Submit project proposal",
+    "description": "Send the 'Project Phoenix' proposal to the review board before the EOD.",
+    "priority": "HIGH",
+    "reminderEnabled": true,
+    "dueDate": "2025-10-28",
+    "tags": "WORK",
+    "isCompleted": false
+  }
+]
